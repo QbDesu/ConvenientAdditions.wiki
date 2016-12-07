@@ -24,6 +24,9 @@
 * [!Compost Soil](Compost-Soil)
 * [!Seed Box](Seed-Box)
 * [!Leaf Collector](Leaf-Collector)
+* [!Tree Tapping](Tree-Tapping)
+    * [!Tree Tap](Tree-Tapping#tree-tap)
+    * [!Sap Bottle](Tree-Tapping#sap-bottle)
 
 ### [!Baubles](Baubles)
 * [Ring of Sunlight](Ring-of-Sunlight)
