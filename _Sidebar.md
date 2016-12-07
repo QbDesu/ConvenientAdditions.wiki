@@ -2,9 +2,9 @@
 ---
 ### [Item Transport & Sorting](Item-Transport-&--Sorting)
 * [Wireless Item Networking](Wireless-Item-Networking)
-    * [!Channel Modules](Wireless-Item-Networking#Channel-Modules)
-    * [!Item Transmitter](Wireless-Item-Networking#Item-Transmitter)
-    * [!Item Receiver](Wireless-Item-Networking#Item-Receiver)
+    * [!Item Transmitter](Wireless-Item-Networking#item-transmitter)
+    * [!Item Receiver](Wireless-Item-Networking#item-receiver)
+    * [!Channel Modules](Wireless-Item-Networking#channel-modules)
 * [!Inventory Proxies](Inventory-Proxies)
 * [!Set Provider](Set-Provider)
 * [Player Interface](Player-Interface)
