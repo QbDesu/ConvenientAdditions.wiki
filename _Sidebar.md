@@ -42,7 +42,7 @@
 * [!Platform](Platform)
 
 ### [!General Convenience](General-Convenience)
-* [!Antidote](Antidote)
+* [Antidote](Antidote)
 * [!Bandage](Bandage)
 * [!Blazing Rock](Blazing-Rock)
 * [Ring of Saturation](Ring-of-Saturation)
