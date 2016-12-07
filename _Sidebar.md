@@ -2,15 +2,27 @@
 ---
 ### [Item Transport & Sorting](Item-Transport-&--Sorting)
 * [Wireless Item Networking](Wireless-Item-Networking)
+    * [!Channel Modules](Channel-Modules)
+    * [!Item Transmitter](Item-Transmitter)
+    * [!Item Receiver](Item-Receiver)
 * [!Inventory Proxies](Inventory-Proxies)
 * [!Set Provider](Set-Provider)
 * [Player Interface](Player-Interface)
+* [!Storage Matrix](Storage-Matrix)
 
 ### [Mining](Mining)
 * [Sunstone](Sunstone)
 * [Ring of Sunlight](Ring-of-Sunlight)
 * [Adventurer's Pickaxe](Adventurer's-Pickaxe)
 * [Powder Keg](Powder-Keg)
+
+### [Farming & Growing](Farming-&--Growing)
+* [!Composter](Composter)
+    * [!Compost](Composter#Compost)
+    * [!Fertilizer](Composter#Fertilizer)
+    * [!Dirt Chunk](Composter#Dirt-Chunk)
+* [!Compost Soil](Compost-Soil)
+* [!Seed Box](Seed-Box)
 
 ### [!Baubles](Baubles)
 * [Ring of Sunlight](Ring-of-Sunlight)
@@ -23,6 +35,7 @@
 * [!Hover Pad](Hover-Pad)
 * [!Ender Plate](Ender-Plate)
 * [!Launching Arrows](Launching-Arrows)
+* [!Platform](Platform)
 
 ### [!General Convenience](General-Convenience)
 * [!Antidote](Antidote)
