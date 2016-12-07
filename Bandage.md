@@ -1,0 +1,1 @@
+A Bandage takes 5 seconds to apply. When applied it the player gets regeneration 3 for 5 seconds.
