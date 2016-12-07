@@ -23,6 +23,7 @@
     * [!Dirt Chunk](Composter#dirt-chunk)
 * [!Compost Soil](Compost-Soil)
 * [!Seed Box](Seed-Box)
+* [!Leaf Collector](Leaf-Collector)
 
 ### [!Baubles](Baubles)
 * [Ring of Sunlight](Ring-of-Sunlight)
