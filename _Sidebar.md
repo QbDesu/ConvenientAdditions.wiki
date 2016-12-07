@@ -1,7 +1,7 @@
 [Home](Home)
 ---
 ### [Item Transport & Sorting](Item-Transport-&--Sorting)
-* [Wireless Item Networking](https://github.com/Necr0/ConvenientAdditions/wiki/Wireless-Item-Networking)
+* [Wireless Item Networking](Wireless-Item-Networking)
 * [!Inventory Proxies](Inventory-Proxies)
 * [!Set Provider](Set-Provider)
 * [Player Interface](Player-Interface)
