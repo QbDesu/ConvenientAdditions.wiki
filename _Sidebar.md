@@ -29,3 +29,5 @@
 * [!Bandage](Bandage)
 * [!Blazing Rock](Blazing-Rock)
 * [!Ring of Saturation](Ring-of-Saturation)
+---
+! = not yet available
