@@ -1,3 +1,5 @@
+This mod aims to improve the following aspects of your everyday Minecraft life:
+
 ### [Item Transport & Sorting](Item-Transport-&--Sorting)
 * [Wireless Item Networking](Wireless-Item-Networking)
 * [!Inventory Proxies](Inventory-Proxies)
