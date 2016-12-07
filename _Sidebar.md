@@ -18,9 +18,9 @@
 
 ### [Farming & Growing](Farming-&--Growing)
 * [!Composter](Composter)
-    * [!Compost](Composter#Compost)
-    * [!Fertilizer](Composter#Fertilizer)
-    * [!Dirt Chunk](Composter#Dirt-Chunk)
+    * [!Compost](Composter#compost)
+    * [!Fertilizer](Composter#fertilizer)
+    * [!Dirt Chunk](Composter#dirt-chunk)
 * [!Compost Soil](Compost-Soil)
 * [!Seed Box](Seed-Box)
 
