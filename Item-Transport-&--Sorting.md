@@ -1,6 +1,6 @@
 The mod provides multiple solutions for item transport and storage.  
 These are:
-* [Wireless Item Networking](https://github.com/Necr0/ConvenientAdditions/wiki/Wireless-Item-Networking)
-* Inventory Proxies
-* Set Provider
-* Player Interface
+* [Wireless Item Networking](Wireless-Item-Networking)
+* [!Inventory Proxies](Inventory-Proxies)
+* [!Set Provider](Set-Provider)
+* [Player Interface](Player-Interface)
