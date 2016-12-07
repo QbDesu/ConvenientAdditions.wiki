@@ -10,7 +10,7 @@
 * [Sunstone](Sunstone)
 * [Ring of Sunlight](Ring-of-Sunlight)
 * [Adventurer's Pickaxe](Adventurer's-Pickaxe)
-* [!Powder Keg](Powder-Keg)
+* [Powder Keg](Powder-Keg)
 
 ### [!Baubles](Baubles)
 * [Ring of Sunlight](Ring-of-Sunlight)
