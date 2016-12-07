@@ -18,15 +18,19 @@ This mod aims to improve the following aspects of your everyday Minecraft life:
 
 ### [Farming & Growing](Farming-&--Growing)
 * [!Composter](Composter)
-    * [!Compost](Composter#Compost)
-    * [!Fertilizer](Composter#Fertilizer)
-    * [!Dirt Chunk](Composter#Dirt-Chunk)
+    * [!Compost](Composter#compost)
+    * [!Fertilizer](Composter#fertilizer)
+    * [!Dirt Chunk](Composter#dirt-chunk)
 * [!Compost Soil](Compost-Soil)
 * [!Seed Box](Seed-Box)
+* [!Leaf Collector](Leaf-Collector)
+* [!Tree Tapping](Tree-Tapping)
+    * [!Tree Tap](Tree-Tapping#tree-tap)
+    * [!Sap Bottle](Tree-Tapping#sap-bottle)
 
 ### [!Baubles](Baubles)
 * [Ring of Sunlight](Ring-of-Sunlight)
-* [!Ring of Saturation](Ring-of-Saturation)
+* [Ring of Saturation](Ring-of-Saturation)
 * [!Amulet of Breath](Amulet-of-Breath)
 * [!Ring of Charging](Ring-of-Charging)
 
@@ -38,10 +42,10 @@ This mod aims to improve the following aspects of your everyday Minecraft life:
 * [!Platform](Platform)
 
 ### [!General Convenience](General-Convenience)
-* [!Antidote](Antidote)
-* [!Bandage](Bandage)
-* [!Blazing Rock](Blazing-Rock)
-* [!Ring of Saturation](Ring-of-Saturation)
+* [Antidote](Antidote)
+* [Bandage](Bandage)
+* [Blazing Rock](Blazing-Rock)
+* [Ring of Saturation](Ring-of-Saturation)
 
 ---
 ! = not yet available
