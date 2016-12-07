@@ -1,3 +1,3 @@
 The Sunstone is an item that can be used to light up an area, like a cave or a mine shaft, around you at the cost of charge. You can right-click while holding it to toggle it on and off given that it has charge to toggle it on. Having it in your inventory while it's turned on allows it to work. You can recharge it when it's deactivated by staying in sunlight while it is in your hotbar or offhand or by leaving the dropped item in sunlight.
 
-It is used to craft the Ring of Sunlight.
+It is used to craft the [Ring of Sunlight]().
