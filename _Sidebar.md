@@ -38,7 +38,7 @@
 * [!Blast Pad](Blast-Pad)
 * [!Hover Pad](Hover-Pad)
 * [!Ender Plate](Ender-Plate)
-* [!Launching Arrows](Launching-Arrows)
+* [!Slime Arrows](Launching-Arrows#slime-arrows)
 * [!Platform](Platform)
 
 ### [!General Convenience](General-Convenience)
@@ -47,5 +47,14 @@
 * [Blazing Rock](Blazing-Rock)
 * [Ring of Saturation](Ring-of-Saturation)
 
+### [!Miscellaneous](Miscellaneous)
+* [!Tome of Transmutation](Tome-of-Transmutation)
+* [!Wrench](Wrench)
+* [!Launching Arrows](Launching-Arrows)
+    * [!Slime Arrows](Launching-Arrows#slime-arrows)
+    * [!Blast Arrows](Launching-Arrows#blast-arrows)
+    * [!Creeper Arrows](Launching-Arrows#creeper-arrows)
+* [!Proximity Sensor](Proximity-Sensor)
+
 ---
-! = not yet available
+! = not yet available, feel free to contribute
