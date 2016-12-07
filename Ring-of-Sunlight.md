@@ -1,0 +1,1 @@
+The Ring of Sunlight is the [Sunstone](Sunstone) in form of a Bauble. The ring uses charge to constantly light up your surroundings when it has enough charge. You can recharge it by staying in sunlight while it is in your hotbar, ring slot or offhand or by leaving the dropped item in sunlight.
