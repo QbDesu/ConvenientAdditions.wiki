@@ -1,0 +1,1 @@
+The Player Interface allows accessing the inventory of the player who is standing on top of the interface. Using hoppers or any other form of piping system and interacting with the block will instead access the player's inventory. If it detects a player it's top lights green.
