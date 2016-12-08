@@ -1,0 +1,1 @@
+When worn the Amulet of Breath uses charge to prevent the player from drowning. The player's air meter can not drop below 1 bubble given the amulet has enough charge. You can recharge it by staying in sunlight while it is in your hotbar, amulet slot or offhand or by leaving the dropped item in sunlight.
