@@ -32,7 +32,7 @@
 * [Ring of Sunlight](Ring-of-Sunlight)
 * [Ring of Saturation](Ring-of-Saturation)
 * [Amulet of Breath](Amulet-of-Breath)
-* [!Ring of Charging](Ring-of-Charging)
+* [Ring of Charging](Ring-of-Charging)
 
 ### [!Player Transport](Player-Transport)
 * [!Blast Pad](Blast-Pad)
