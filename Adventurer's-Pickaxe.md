@@ -7,7 +7,7 @@ The pickaxe gets semi-random upgrades each time it levels up. The upgrades in pa
 * Stone Mined   : Bonus speed against blocks at lower mining level (+0.75 per upgrade| caps at 7.5)
 * Blocks Digged : Digging Speed (+0.5 per upgrade| caps at 7.5)
 * Ore Mined     : Vein Size(ore vein mining) (+12 per upgrade| caps at 48)
-
+The maximum durability will be increased by pickaxe's level times two.
 
 Other than that theres also fixed upgrades to essential features on set levels:
 * Level 5 : Mining level up (matches stone)
