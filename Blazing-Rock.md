@@ -1,1 +1,0 @@
-The blazing rock can be used as a supplement for furnace fuel. Instead of being used up it uses charge to fuel the furnace or the machine in question. You can recharge it by staying in sunlight while it is in your hotbar or offhand or by leaving the dropped item in sunlight.
