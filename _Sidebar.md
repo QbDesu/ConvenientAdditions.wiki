@@ -44,7 +44,7 @@
 ### [!General Convenience](General-Convenience)
 * [Antidote](Antidote)
 * [Bandage](Bandage)
-* [Blazing Rock](Blazing-Rock)
+* [Blazing Orb](Blazing-Orb)
 * [Ring of Saturation](Ring-of-Saturation)
 
 ### [!Miscellaneous](Miscellaneous)
